@@ -14,7 +14,5 @@ words = [
     for v in data["words"]
 ]
 
-print(words)
-
 with open("words.pkl", "wb") as f:
     pickle.dump(words, f)
